@@ -1,1 +1,1 @@
-alert("hack");
+alert(document.domain);
